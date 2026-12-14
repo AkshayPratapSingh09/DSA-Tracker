@@ -21,7 +21,7 @@ import-1768247344544-16,Arrays,Container With Most Water,#,Flipkart Dunzo Interv
 import-1768247344544-17,Arrays,Given Sum Pair,#,Infosys Amazon Flipkart Interview Qs,Medium,Pending
 import-1768247344544-18,Arrays,Kth - Smallest Element,#,ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe,Medium,Pending
 import-1768247344544-19,Arrays,Merge Overlapping Intervals,#,Google Interview Qs,Medium,Pending
-import-1768247344544-20,Arrays,Find Minimum Number of Merge Operations to Make an Array Palindrome,#,Amazon,Medium,Done
+import-1768247344544-20,Arrays,Find Minimum Number of Merge Operations to Make an Array Palindrome,#,Amazon,Medium,Pending
 import-1768247344544-21,Arrays,Given an Array of Numbers Arrange the Numbers to Form the Biggest Number,#,Barclays Interview Qs,Medium,Pending
 import-1768247344544-22,Arrays,Space Optimization Using Bit Manipulations,#,Amazon,Medium,Pending
 import-1768247344544-23,Arrays,Subarray Sum Divisible K,#,Snapdeal Microsoft,Medium,Pending
@@ -47,7 +47,7 @@ import-1768247344544-42,Strings,Longest Prefix Suffix,#,Flipkart Swiggy IQ,Mediu
 import-1768247344544-43,Strings,Rabin-Karp Algorithm for Pattern Searching,#,Microsoft,Medium,Pending
 import-1768247344544-44,Strings,Transform One String to Another using Minimum Number of Given Operation,#,Directi,Medium,Pending
 import-1768247344544-45,Strings,Minimum Window Substring,#,Amazon Google MakeMyTrip Streamoid Technologies Microsoft Media.net Atlassian Flipkart,Medium,Done
-import-1768247344544-46,Strings,Boyer Moore Algorithm for Pattern Searching,#,Amdocs,Medium,Done
+import-1768247344544-46,Strings,Boyer Moore Algorithm for Pattern Searching,#,Amdocs,Medium,Pending
 import-1768247344545-47,Strings,Word Wrap,#,Microsoft,Medium,Done
 import-1768247344545-48,2D Arrays,Zigzag (or diagonal) Traversal of Matrix,#,Amazon,Medium,Done
 import-1768247344545-49,2D Arrays,Set Matrix Zeroes,#,Amazon Microsoft,Medium,Done
@@ -62,7 +62,7 @@ import-1768247344545-57,2D Arrays,Maximum Size Rectangle of all 1s,#,Amazon Micr
 import-1768247344545-58,Searching & Sorting,Permute Two Arrays such that Sum of Every Pair is Greater or Equal to K,#,Samsung,Medium,Pending
 import-1768247344545-59,Searching & Sorting,counting sort,#,Samsung Morgan Stanley Snapdeal EPAM Systems,Medium,Done
 import-1768247344545-60,Searching & Sorting,find common elements three sorted arrays,#,MAQ Software Microsoft VMWare,Medium,Done
-import-1768247344545-61,Searching & Sorting,Searching in an array where adjacent differ by at most k,#,TCS Amazon,Medium,Done
+import-1768247344545-61,Searching & Sorting,Searching in an array where adjacent differ by at most k,#,TCS Amazon,Medium,Pending
 import-1768247344545-62,Searching & Sorting,ceiling in a sorted array,#,TCS,Medium,Done
 import-1768247344545-63,Searching & Sorting,Piar with given difference,#,Amazon Visa,Medium,Done
 import-1768247344545-64,Searching & Sorting,majority element,#,Amazon Google,Medium,Done
