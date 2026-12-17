@@ -2,7 +2,7 @@
 def-1,Arrays,Maximum and Minimum Element,https://www.geeksforgeeks.org/maximum-and-minimum-in-an-array/,Amazon Google Microsoft,Easy,Pending
 def-2,Arrays,Reverse the Array,https://www.geeksforgeeks.org/write-a-program-to-reverse-an-array-or-string/,Infosys,Easy,Pending
 def-3,Arrays,Maximum Subarray (Kadane's),https://leetcode.com/problems/maximum-subarray/,Facebook Microsoft,Medium,Pending
-import-1768247344544-0,Arrays,Maximum and Minimum Element in an Array,#,ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe,Medium,Done
+import-1768247344544-0,Arrays,Maximum and Minimum Element in an Array,#,ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe,Medium,Pending
 import-1768247344544-2,Arrays,Maximum-Subarray,#,Microsoft Facebook Interview Qs,Medium,Pending
 import-1768247344544-3,Arrays,Contains Duplicate,#,Amazon Interview Qs,Medium,Pending
 import-1768247344544-4,Arrays,Chocolate Distribution Problem,#,Amazon Interview Qs,Medium,Pending
@@ -49,7 +49,7 @@ import-1768247344544-44,Strings,Transform One String to Another using Minimum Nu
 import-1768247344544-45,Strings,Minimum Window Substring,#,Amazon Google MakeMyTrip Streamoid Technologies Microsoft Media.net Atlassian Flipkart,Medium,Pending
 import-1768247344544-46,Strings,Boyer Moore Algorithm for Pattern Searching,#,Amdocs,Medium,Pending
 import-1768247344545-47,Strings,Word Wrap,#,Microsoft,Medium,Pending
-import-1768247344545-48,2D Arrays,Zigzag (or diagonal) Traversal of Matrix,#,Amazon,Medium,Done
+import-1768247344545-48,2D Arrays,Zigzag (or diagonal) Traversal of Matrix,#,Amazon,Medium,Pending
 import-1768247344545-49,2D Arrays,Set Matrix Zeroes,#,Amazon Microsoft,Medium,Done
 import-1768247344545-50,2D Arrays,Spiral Matrix,#,Flipkart Apple Societe Generale IQ,Medium,Done
 import-1768247344545-51,2D Arrays,Rotate Image,#,Microsoft Paytm Samsung Adobe,Medium,Done
@@ -83,10 +83,10 @@ import-1768247344545-78,Searching & Sorting,Aggressive Cows,#,Adobe,Medium,Done
 import-1768247344545-79,Searching & Sorting,Allocate Minimum number of Pages,#,Google Infosys Codenation Amazon Microsoft,Medium,Done
 import-1768247344545-80,Searching & Sorting,Minimum Swaps to Sort,#,Amazon Google,Medium,Pending
 import-1768247344545-81,Backtracking,Backtracking Set 2 Rat in a Maze,#,Microsoft Amazon,Medium,Pending
-import-1768247344545-82,Backtracking,Combinational Sum,#,Adobe Amazon Microsoft,Medium,Done
-import-1768247344545-83,Backtracking,Crossword-Puzzle,#,Microsoft,Medium,Done
-import-1768247344545-84,Backtracking,Longest Possible Route in a Matrix with Hurdles,#,Microsoft,Medium,Done
-import-1768247344545-85,Backtracking,Printing all solutions in N-Queen Problem,#,Accolite Amazon Amdocs D-E-Shaw MAQ Software Twitter Visa Microsoft,Medium,Done
+import-1768247344545-82,Backtracking,Combinational Sum,#,Adobe Amazon Microsoft,Medium,Pending
+import-1768247344545-83,Backtracking,Crossword-Puzzle,#,Microsoft,Medium,Pending
+import-1768247344545-84,Backtracking,Longest Possible Route in a Matrix with Hurdles,#,Microsoft,Medium,Pending
+import-1768247344545-85,Backtracking,Printing all solutions in N-Queen Problem,#,Accolite Amazon Amdocs D-E-Shaw MAQ Software Twitter Visa Microsoft,Medium,Pending
 import-1768247344545-86,Backtracking,Solve the Sudoku,#,Amazon Directi Flipkart MakeMyTrip MAQ Software Microsoft Ola Cabs Oracle PayPal Zoho,Medium,Pending
 import-1768247344545-87,Backtracking,Partition Equal Subset Sum,#,Amazon Adobe Accolite Traveloka,Medium,Pending
 import-1768247344545-88,Backtracking,M Coloring Problem,#,Amazon,Medium,Done
