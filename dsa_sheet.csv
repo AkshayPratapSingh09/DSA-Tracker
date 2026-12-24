@@ -61,14 +61,14 @@ import-1768247344545-56,2D Arrays,Create a Matrix with Alternating Rectangles of
 import-1768247344545-57,2D Arrays,Maximum Size Rectangle of all 1s,#,Amazon Microsoft,Medium,Pending
 import-1768247344545-58,Searching & Sorting,Permute Two Arrays such that Sum of Every Pair is Greater or Equal to K,#,Samsung,Medium,Pending
 import-1768247344545-59,Searching & Sorting,counting sort,#,Samsung Morgan Stanley Snapdeal EPAM Systems,Medium,Done
-import-1768247344545-60,Searching & Sorting,find common elements three sorted arrays,#,MAQ Software Microsoft VMWare,Medium,Done
+import-1768247344545-60,Searching & Sorting,find common elements three sorted arrays,#,MAQ Software Microsoft VMWare,Medium,Pending
 import-1768247344545-61,Searching & Sorting,Searching in an array where adjacent differ by at most k,#,TCS Amazon,Medium,Pending
 import-1768247344545-62,Searching & Sorting,ceiling in a sorted array,#,TCS,Medium,Done
 import-1768247344545-63,Searching & Sorting,Piar with given difference,#,Amazon Visa,Medium,Done
 import-1768247344545-64,Searching & Sorting,majority element,#,Amazon Google,Medium,Done
 import-1768247344545-65,Searching & Sorting,count triplets with sum smaller that a given value,#,Amazon SAP Labs,Medium,Pending
 import-1768247344545-66,Searching & Sorting,Maximum Sum Subsequence with no adjacent elements,#,Amazon FactSet Oxigen Wallet OYO Rooms Paytm Walmart Yahoo Adobe Flipkart,Medium,Pending
-import-1768247344545-67,Searching & Sorting,Merge Sorted Arrays using O(1) Space,#,Amdocs Brocade Goldman Sachs Juniper Networks Linkedin Microsoft Quikr Snapdeal Synopsys Zoho Adobe,Medium,Done
+import-1768247344545-67,Searching & Sorting,Merge Sorted Arrays using O(1) Space,#,Amdocs Brocade Goldman Sachs Juniper Networks Linkedin Microsoft Quikr Snapdeal Synopsys Zoho Adobe,Medium,Pending
 import-1768247344545-68,Searching & Sorting,Inversion of Array,#,Adobe Amazon BankBazaar Flipkart Microsoft Myntra MakeMyTrip,Medium,Done
 import-1768247344545-69,Searching & Sorting,Find Duplicates in O(n) Time and O(1) Extra Space,#,Amazon D-E-Shaw Flipkart Paytm Qualcomm Zoho,Medium,Pending
 import-1768247344545-70,Searching & Sorting,Radix Sort,#,Amazon Microsoft,Medium,Done
@@ -77,7 +77,7 @@ import-1768247344545-72,Searching & Sorting,Make all Array Elements Equal,#,Amaz
 import-1768247344545-73,Searching & Sorting,Check if Reversing a Sub Array Make the Array Sorted,#,Amazon,Medium,Pending
 import-1768247344545-74,Searching & Sorting,Find Four Elements that Sum to a Given Value,#,Adobe Amazon Google Microsoft OYO Rooms,Medium,Pending
 import-1768247344545-75,Searching & Sorting,Median of Two Sorted Array with Different Size,#,Amazon Samsung Microsoft Google,Medium,Pending
-import-1768247344545-76,Searching & Sorting,Median of Stream of Integers Running Integers,#,Amazon Google,Medium,Done
+import-1768247344545-76,Searching & Sorting,Median of Stream of Integers Running Integers,#,Amazon Google,Medium,Pending
 import-1768247344545-77,Searching & Sorting,Print Subarrays with 0 Sum,#,Paytm Adobe,Medium,Done
 import-1768247344545-78,Searching & Sorting,Aggressive Cows,#,Adobe,Medium,Done
 import-1768247344545-79,Searching & Sorting,Allocate Minimum number of Pages,#,Google Infosys Codenation Amazon Microsoft,Medium,Done
